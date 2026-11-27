@@ -4,6 +4,7 @@ Covid-19 was a global pandemic that resulted in a large number of deaths. This p
 - Which country recorded the highest number of daily confirmed deaths per million people in 2022?
 - Which months in 2022 experienced the highest mortality flow, and did waves overlap?
 
-Data Source: Our World in Data - Covid-19 Deaths
-Measure used: Daily new confirmed COVID-19 deaths per million people
-Sample Size: 1460 recods
+## Data:
+- Data Source: Our World in Data - Covid-19 Deaths
+- Measure used: Daily new confirmed COVID-19 deaths per million people
+- Sample Size: 1460 recods
