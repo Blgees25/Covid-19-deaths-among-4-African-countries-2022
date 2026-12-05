@@ -16,9 +16,14 @@ Covid-19 was a global pandemic that resulted in a large number of deaths. This p
 - There are cells with zero values, (372 Total) distributed across the four countries, which are valid for analysis and represent days when no deaths were recorded, and they don’t mean there was an error in data collection.
 - No duplicates, empty, or negative values.
   
-  ## Analysis Result:
+  ## Analysis Results:
 - The total number of recorded deaths per 1 million people for the 4 countries during 2022 were 255.71. South Africa shows the highest deaths record across all countries with sum of 187.72 deaths per 1 M.
 - Sudan came next to South Africa with sum of 33.92 deaths per 1 M, followed by Egypt with sum of 28.11 deaths per 1 M.
 - Kenya recorded the lowest number with sum of 5.96 deaths per 1 M.
-- January, February, and March recorded the highest number of deaths per million in the four countries in 2022, with a total of 207.97 deaths, which represents 81.3% of the total number of deaths in 2022. February recorded the highest death rate.
-- 
+- January, February, and March recorded the highest total number of deaths per million people in the four countries during 2022, with a total of 207.97 deaths, which represents 81.3% of the total number of deaths in 2022. February recorded the highest death rate.
+- South Africa recorded the highest death peak in February with sum of 70.35 deaths per 1 M (37.8% of total deaths)
+- Sudan recorded the highest death peak in March with sum of 20.30 deaths per 1 M (59.8% of total deaths)
+- Egypt recorded the highest death peak in February with sum of 12.86 deaths per 1 M (45.7% of total deaths)
+- Kenya recorded the highest death peak in January with sum of 3.78 deaths per 1 M (63.4% of total deaths)
+-  August, September and October recorded the lowest total number of deaths per million people in 2022, with total of 5.89 deaths per million (2.3% of total deaths).
+  
