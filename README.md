@@ -27,6 +27,14 @@ Covid-19 was a global pandemic that resulted in a large number of deaths. This p
 - Kenya recorded the highest death peak in January with sum of 3.78 deaths per 1 M (63.4% of total deaths)
 -  August, September and October recorded the lowest total number of deaths per million people in 2022, with total of 5.89 deaths per million (2.3% of total deaths).
 
-<img width="787" height="360" alt="Total COVID-19 Deaths Per 1M by Country" src="https://github.com/user-attachments/assets/286c1c73-95de-4b1b-8a2b-14846a6257d8" />
+  ## Charts:
+
+ Total COVID-19 Deaths Per 1M by Country
+      <img width="787" height="360" alt="Total COVID-19 Deaths Per 1M by Country" src="https://github.com/user-attachments/assets/286c1c73-95de-4b1b-8a2b-14846a6257d8" />
+
+  
+Monthly COVID-19 Deaths per 1M by Country 
+      <img width="352" height="25" alt="image" src="https://github.com/user-attachments/assets/dadbbcca-ed69-422d-9435-647b8cd2ef62" />
+
 
   
