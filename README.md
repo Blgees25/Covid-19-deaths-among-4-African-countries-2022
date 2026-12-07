@@ -33,14 +33,14 @@ Covid-19 was a global pandemic that resulted in a large number of deaths. This p
 
 ## Results Interpretation & Data Limitations
  Although South Africa recorded the highest new deaths per million people (187.72 deaths per million people ,73.4% of total deaths) among the four countries out of a combined total of 255.71 new deaths per million (Sudan 33.92 deaths per million people, Egypt 28.11 deaths per million people and Kenya 5.96 deaths per million people) in the comparison during 2022, these figures should be interpreted cautiously rather than treated as confirmed or exhaustive totals. Diagnostic approaches and testing capacity vary across countries and regions, some areas rely more heavily on symptom-based assessment and preliminary screening when confirmatory testing is limited or unavailable, while others make broader use of confirmatory molecular testing (such as RT-PCR). Consequently, reported figures are likely underestimates and actual mortality may be higher. In addition, recorded deaths depend on actual case and death reporting, including whether home deaths are captured in official surveillance.
-In addition across all four countries combined in 2022, deaths hit their peak in the early months mainly February, January, and March (totaling 207.97),then dropped noticeably later in the year, with the lowest three months being September, August, and October (totaling 5.89). The lowest months can vary by country (like November at 0.00 in Egypt and June at 0.01 in Kenya). These monthly differences show the wave and seasonal dynamics, plus the chance of reporting delays or backdated updates.
+On the other hand, across all four countries combined in 2022, deaths hit their peak in the early months mainly February, January, and March (totaling 207.97), then dropped noticeably later in the year, with the lowest three months being September, August, and October (totaling 5.89). The lowest months can vary by country (like November at 0.00 in Egypt and June at 0.01 in Kenya). These monthly differences show the wave and seasonal dynamics, plus the chance of reporting delays or backdated updates.
   
 ## Charts:
 
 - Total COVID-19 Deaths Per 1M by Country:
   A graphical analysis of the total deaths in the four countries for 2022, showing the variation in the number of deaths between them.
   
-      <img width="787" height="360" alt="Total COVID-19 Deaths Per 1M by Country" src="https://github.com/user-attachments/assets/286c1c73-95de-4b1b-8a2b-14846a6257d8" />
+  <img width="787" height="360" alt="Total COVID-19 Deaths Per 1M by Country" src="https://github.com/user-attachments/assets/286c1c73-95de-4b1b-8a2b-14846a6257d8" />
 
   
 - Monthly COVID-19 Deaths per 1M by Country:
@@ -53,7 +53,7 @@ In addition across all four countries combined in 2022, deaths hit their peak in
  ON the other hand, since deaths were concentrated at the beginning of 2022 (Jan–Mar) and then decreased later (Aug–Oct), it's best to combine testing readiness, hospital capacity, and early warning with basic prevention methods like boosting vaccination for the most vulnerable, improving ventilation indoors, sticking to preventive and hygiene practices, and ramping up protection during peak transmission while continuing regular monthly reporting all year to clearly distinguish between actual declines and delayed data.
 
 ### Repository Structure:
--README.md: Project overview, Data, cleaning decisions, analysis results, limitations, charts and recommendations.
--covid.csv: Original dataset downloaded from Our World in Data.
--covid.xlsx: Initial workbook.
--covid.xslx: cleaned data, pivot tables and pivot charts.
+- README.md: Project overview, Data, cleaning decisions, analysis results, limitations, charts and recommendations.
+- covid.csv: Original dataset downloaded from Our World in Data.
+- covid.xlsx: Initial workbook.
+- covid.xslx: cleaned data, pivot tables and pivot charts.
