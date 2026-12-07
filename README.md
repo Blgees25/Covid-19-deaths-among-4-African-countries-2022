@@ -47,7 +47,8 @@ On the other hand, across all four countries combined in 2022, deaths hit their 
 - Monthly COVID-19 Deaths per 1M by Country:
   Combined monthly total of new deaths per million people across South Africa, Sudan, Egypt, and Kenya in 2022, highlighting the peak (Feb 93.84, Jan 74.39, Mar 39.74) and the sharp decline (Sep 1.50, Aug 2.15, Oct 2.24).
   
-    <img width="942" height="392" alt="Monthly COVID-19 Deaths per 1M by Country" src="https://github.com/user-attachments/assets/03350dd6-6043-4ca8-96b5-ccbb963999da" />
+   <img width="942" height="392" alt="chart2" src="https://github.com/user-attachments/assets/a5f00994-9a98-485e-8d31-741a02adc17d" />
+
 
 ## Recommendations:
  Given the huge differences in new death rates (per million) between South Africa (187.72 per million; 73.4% of the total for the four countries) and Sudan (33.92), Egypt (28.11), and Kenya (5.96), it's better to focus on expanding access to confirmed testing (like RT-PCR) in countries and areas with lower coverage, making sure all deaths are recorded both inside and outside hospitals (including home and community deaths), and also standardize reporting methods and link hospital records with official death records to improve the accuracy of comparisons later on.
