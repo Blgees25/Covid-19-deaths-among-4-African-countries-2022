@@ -42,6 +42,7 @@ On the other hand, across all four countries combined in 2022, deaths hit their 
   
   <img width="787" height="360" alt="Total COVID-19 Deaths Per 1M by Country" src="https://github.com/user-attachments/assets/286c1c73-95de-4b1b-8a2b-14846a6257d8" />
 
+
   
 - Monthly COVID-19 Deaths per 1M by Country:
   Combined monthly total of new deaths per million people across South Africa, Sudan, Egypt, and Kenya in 2022, highlighting the peak (Feb 93.84, Jan 74.39, Mar 39.74) and the sharp decline (Sep 1.50, Aug 2.15, Oct 2.24).
@@ -50,7 +51,7 @@ On the other hand, across all four countries combined in 2022, deaths hit their 
 
 ## Recommendations:
  Given the huge differences in new death rates (per million) between South Africa (187.72 per million; 73.4% of the total for the four countries) and Sudan (33.92), Egypt (28.11), and Kenya (5.96), it's better to focus on expanding access to confirmed testing (like RT-PCR) in countries and areas with lower coverage, making sure all deaths are recorded both inside and outside hospitals (including home and community deaths), and also standardize reporting methods and link hospital records with official death records to improve the accuracy of comparisons later on.
- ON the other hand, since deaths were concentrated at the beginning of 2022 (Jan–Mar) and then decreased later (Aug–Oct), it's best to combine testing readiness, hospital capacity, and early warning with basic prevention methods like boosting vaccination for the most vulnerable, improving ventilation indoors, sticking to preventive and hygiene practices, and ramping up protection during peak transmission while continuing regular monthly reporting all year to clearly distinguish between actual declines and delayed data.
+ On the other hand, since deaths were concentrated at the beginning of 2022 (Jan–Mar) and then decreased later (Aug–Oct), it's best to combine testing readiness, hospital capacity, and early warning with basic prevention methods like boosting vaccination for the most vulnerable, improving ventilation indoors, sticking to preventive and hygiene practices, and ramping up protection during peak transmission while continuing regular monthly reporting all year to clearly distinguish between actual declines and delayed data.
 
 ### Repository Structure:
 - README.md: Project overview, Data, cleaning decisions, analysis results, limitations, charts and recommendations.
