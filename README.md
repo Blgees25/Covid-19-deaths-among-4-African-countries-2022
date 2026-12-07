@@ -57,5 +57,4 @@ On the other hand, across all four countries combined in 2022, deaths hit their 
 ### Repository Structure:
 - README.md: Project overview, Data, cleaning decisions, analysis results, limitations, charts and recommendations.
 - covid.csv: Original dataset downloaded from Our World in Data.
-- covid.xlsx: Initial workbook.
 - covid.xslx: cleaned data, pivot tables and pivot charts.
